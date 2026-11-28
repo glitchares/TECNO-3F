@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AF | Agencia Turística</title>
+    <meta name="description" content="Agencia de viajes argentina">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header id="arriba">
+    
+        <img src="img/logo_agencia.jpg" alt="logo oficial de la agencia de viajes" width="50" height="40">
+        <nav>
+            <ul> 
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#buscador">Buscador</a></li>
+                <li><a href="#formulario">Formulario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h1>Agencia Fueguina</h1>
+            <p>
+            Somos la agencia de viajes <strong>líder</strong> en Argentina, revolucionaria en Ushuaia desde 2007.
+            Hemos logrado extender nuestros servicios digitales para que de un solo click, tu próximo destino, tenga lugar tanto en tu <strong>agenda</strong> como en la nuestra.
+            Reunimos los mejores vuelos y hoteles, con Kayak, Trivago y Booking integrados en nuestro buscador para que tu paquete de viaje ideal solo tome completar un formulario. 
+            </p> <!--cambiar muy repetitivo mal redactado-->
+        </section>
+
+        <section id="buscador">
+            <h2>Selector de viajes</h2>
+            <input id="selector" type="text" placeholder="Buscá tu próximo destino acá" aria-label="Buscar destino">
+            <button type="button "id="btnMejores">+sugerencias</button>
+            <div id="contenedor"></div>
+        </section>
+
+        <section id="formulario">
+            <h2>Agenda Automática</h2>
+            <p> Al tener una cuenta asociada a AF, generamos un sistema de agenda automática, simplemente rellená el formulario para que tu paquete de viaje esté listo para adquirir. <a href="#buscador">Buscar próximo destino</a>
+            </p>
+
+            <form id="formulario-agenda">
+                <div>
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" name="nombre" id="nombre" required>
+                </div>
+
+                <div>
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+
+                <div>
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" name="telefono" id="telefono" required>
+                </div>
+
+                <div>
+                    <label for="fecha_ida">Fecha de ida</label>
+                    <input type="date" name="fecha_ida" id="fecha_ida" required>
+                </div>
+
+                <div>
+                    <label for="fecha_vuelta">Fecha de vuelta</label>
+                    <input type="date" name="fecha_vuelta" id="fecha_vuelta" required>
+                </div>
+
+                <div>
+                    <label for="personas">Cantidad de personas</label>
+                    <select id="personas" name="personas" required>
+
+                        <option value="" selected disabled>Seleccioná cuántas personas viajarán</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    
+                    </select>
+                </div>
+
+                <div>
+                    <label for="clase">Clase</label>
+                    <select id="clase" name="clase" required>
+                        <option value="" selected disabled>Elegí el tipo de cabina</option>
+                        <option value="turista">Turista</option>
+                        <option value="premium">Premium economy</option>
+                        <option value="business">Business</option>
+                        <option value="primera">Primera clase</option>
+                    </select>
+                </div>
+
+                <div>
+                    <fieldset>
+                        <legend>¿Llevás mascotas?</legend>
+                        <input type="radio" name="mascotas" id="si-mascota" value="si" required>
+                        <label for="si-mascota">Sí</label>
+
+                        <input type="radio" name="mascotas" id="no-mascota" value="no">
+                        <label for="no-mascota">No</label>
+                    </fieldset>
+                </div>
+
+                <div>
+                    <label for="detalles">¿Detalles a considerar?</label>
+                    <textarea id="detalles" name="detalles" rows="4"></textarea>
+                </div>
+
+              <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer id="contacto"> <!--hr pero en css-->
+        <p>
+            <a href="mailto:agencia@fueguina.gob.ar">agencia@fueguina.gob.ar</a>
+            <a href="tel:080066449765">0800-6644-9765</a>
+            <a href="https://x.com/agenciafueguina" target="_blank" rel="noopener noreferrer">Seguinos en X</a>
+        </p>
+
+        <p>Av. San Martín 775, Tierra del Fuego, Argentina</p>
+
+        <address>
+            Autora: Mia Maria
+            <a href="mailto:glitchares@gmail.com">glitchares@gmail.com</a>
+        </address>
+
+        <p>&copy; 2026 glitchares. Todos los derechos reservados.</p>
+
+        <a href="#arriba">Volver arriba</a>
+    </footer>
+   
+    <script src="./script.js"></script>
+
+</body>
+</html>
+
