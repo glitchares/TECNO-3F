@@ -1,0 +1,254 @@
+:root {
+  --color-texto:#f3d0b3;
+  --color-secundario: #19314d;
+  --color-fondo: #5f463f;
+  --color-exito: #95f1aa;
+  --color-advertencia:#eed078 ;
+  --color-terciario: #690b15;
+  --color-peligro: #ffaab2;
+  --color-info:#a2aeb3;
+  --fuente-principal:"PlayFair Display", serif ;
+  --color-tarjeta:#6f8ca4;
+  --sombra-tarjeta: 0 4px 14px rgba(0, 0, 0, 0.09);
+}
+
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {font-size: 16px; scroll-behavior: smooth}
+
+
+body {
+  font-family: var(--fuente-principal);
+  font-size: 1rem;
+  color: var(--color-texto);
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: var(--color-fondo);
+}
+
+header {
+  background-color: var(--color-tarjeta);
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  flex-wrap: wrap;
+
+}
+
+#menu {
+  display: none;
+  width: 100%;
+}
+
+#menu.abierto { display: block;}
+
+nav ul {
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  color:var(--color-secundario);
+  text-decoration: none ;
+  padding: 0.75rem;
+}
+
+nav a:hover{
+  color: var(--color-terciario);
+}
+
+#contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) ;
+  gap: 1.5rem ;
+}
+
+.tarjeta{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background-color: var(--color-secundario);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  box-shadow: var(--sombra-tarjeta);
+}
+
+.tarjeta img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: top;
+}
+
+
+.tarjeta h3 {
+  font-style: italic;
+  font-weight: 300;
+}
+
+.tarjeta p {
+  color: var(--color-info);
+  text-align: start;
+}
+
+
+.tarjeta a {
+  color: var(--color-advertencia);
+}
+
+#formulario-agenda {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+
+#formulario-agenda div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem; 
+}
+
+
+#formulario-agenda input:not([type="radio"]),
+#formulario-agenda select,
+#formulario-agenda textarea{
+  font: inherit;
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--color-info);
+  border-radius: 0.5rem;
+}
+
+
+#formulario-agenda input:focus,
+#formulario-agenda select:focus,
+#formulario-agenda textarea:focus {
+  border-color: var(--color-exito);
+}
+
+fieldset label {
+  margin-right: 1rem;
+}
+
+#formulario-agenda button {
+  align-self: flex-start;
+  font: inherit;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: var(--color-exito);
+  color: var(--color-fondo);
+  cursor: pointer;
+
+}
+
+#formulario-agenda button:hover {
+  background-color: var(--color-advertencia);
+
+}
+
+.error {
+  display: block;
+  color: var(--color-peligro);
+}
+
+
+#mensajeFormulario{
+  color: var(--color-exito);
+}
+
+footer {
+  display: flex;
+  padding: 0.75rem;
+  text-align: center;
+  margin-top: auto;
+  color: var(--color-secundario);
+  background-color: var(--color-tarjeta);
+}
+
+footer p a,
+footer address a  {
+  color: var(--color-terciario);
+}
+
+
+#selector {
+  font: inherit;
+  font-size: 0.90rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: var(--color-info);
+  color: var(--color-fondo);
+  cursor: pointer;
+  
+}
+
+#btnBuscar{
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: var(--color-exito);
+  color: var(--color-fondo);
+  cursor: pointer;
+
+}
+
+#btnSugerencias{
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: var(--color-exito);
+  color: var(--color-fondo);
+  cursor: pointer;
+
+}
+
+#btnArriba {
+    position: fixed;
+    font: inherit;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: var(--color-exito);
+    color: var(--color-fondo);
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
+@media (min-width: 768px){
+  #menu { 
+    display: block;
+    width: auto;
+  }
+
+  #btnMenu { display: none; }
+
+  nav ul {
+    display: flex;
+    gap: 1em;
+    padding: 1em;
+
+  }
+}
+
+/*{ outline: 1px solid red; }*/ 
+
+
+
+
+
+
+
+
+
+    
